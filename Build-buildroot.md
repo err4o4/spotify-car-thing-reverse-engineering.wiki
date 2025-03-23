@@ -27,6 +27,8 @@ Comment out `overskride` (bluetooth UI) and all requred libs for that. `bluetoot
     # BR2_PACKAGE_LIBGTK4=y
     # BR2_PACKAGE_LIBGTK4_WAYLAND=y
     # BR2_PACKAGE_LIBADWAITA=y
+    # BR2_PACKAGE_GRAPHENE=y
+
 
 Add correct paths for rootfs overlay, kernel tarball and kernel config
 
