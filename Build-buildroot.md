@@ -35,7 +35,10 @@ Add correct paths for rootfs overlay, kernel tarball and kernel config
     BR2_LINUX_KERNEL_CUSTOM_TARBALL_LOCATION="file://../6.6.43_20240801.tar.gz"
     BR2_LINUX_KERNEL_CUSTOM_CONFIG_FILE="../notes-superbird/config_linux_20240729"
 
+
 Save config, run `make menuconfig` and exit with save. It should correctly update .config
+
+
 
 Manually apply patch for sway
 Edit package/sway/Config.in
