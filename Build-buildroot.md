@@ -32,7 +32,7 @@ Comment out `overskride` (bluetooth UI) and all requred libs for that. `bluetoot
 Add correct paths for rootfs overlay, kernel tarball and kernel config
 
     BR2_ROOTFS_OVERLAY="../notes-superbird/buildroot/rootfs_overlay"
-    BR2_LINUX_KERNEL_CUSTOM_TARBALL_LOCATION="file://../6.6.43_20240801.tar.gz"
+    BR2_LINUX_KERNEL_CUSTOM_TARBALL_LOCATION="file:///$(realpath ../6.6.43_20240801.tar.gz)"
     BR2_LINUX_KERNEL_CUSTOM_CONFIG_FILE="../notes-superbird/config_linux_20240729"
 
 
