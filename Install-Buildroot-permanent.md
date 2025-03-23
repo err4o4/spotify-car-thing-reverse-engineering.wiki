@@ -104,6 +104,8 @@ Download rootfs from [here](https://github.com/alexcaoys/notes-superbird/release
 
 Download kernel and dtb from [here](https://github.com/alexcaoys/linux-superbird-6.6.y/releases/tag/6.6.43_20240801 "here")
 
+If you set `network=eth` in bootargs, it will try to bring up usb host ethernet adapter first before fallback back to g_ether. It is not guarenteed to work under all circumstances.
+
 	./superbird_tool.py --burn_mode
 	cd ../files/boot_initrd/initrd/
 	python3 ./amlogic_device.py --initrd ./env_initrd.txt ./Image_6.6.41 ./rootfs.cpio.uboot ./meson-g12a-superbird.dtb
