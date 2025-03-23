@@ -21,3 +21,7 @@ Power device with 1 and 4 buttons pressed
 
 Wait 10 sec and unplug
 
+## Restore from dump
+	 ./superbird_tool.py --restore_device ../files/dump/
+
+Wait 10 sec and unplug
